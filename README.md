@@ -1,6 +1,6 @@
-### Hi! 👋 I'm Iván López Benavent
+### Hi there 👋, I'm Iván López Benavent
 
-### Full Stack Web Developer · Java + Spring Boot · Angular
+<h3 align="center">Full Stack Web Developer · Java + Spring Boot · Angular</h3>
 
 ![Profile views](https://komarev.com/ghpvc/?username=IvanL07&label=Profile%20views&color=0e75b6&style=flat)
 
