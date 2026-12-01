@@ -1,5 +1,3 @@
-🇬🇧 English | [🇪🇸 Español](README.md)
-
 ### Hi! 👋 I'm Iván López Benavent
 
 ### Full Stack Web Developer · Java + Spring Boot · Angular
