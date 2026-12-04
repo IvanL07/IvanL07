@@ -7,7 +7,7 @@
 - 🔭 I am currently studying **Web Application Development (DAW)** at **Digitech FP**, in Valencia.
 - 💻 I am interested in creating useful web applications and taking care of the user experience.
 - 🛠️ I work with technologies such as **HTML, CSS, JavaScript, TypeScript, Angular, Java, Spring Boot, MySQL, MongoDB and Git**.
-- 🌱 I continue learning and improving my skills.
+- 📚 I continue learning and improving my skills.
 - 📫 You can contact me at [**ivan.lopez.benavent@gmail.com**](mailto:ivan.lopez.benavent@gmail.com).
 
 <br />
